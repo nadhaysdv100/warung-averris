@@ -260,7 +260,7 @@ while ($row = $data->fetch_assoc()) :
     <!-- Nama Role -->
     <td class="px-6 py-4">
         <span class="px-2 py-1 bg-emerald-50 text-emerald-700 text-label-md rounded-full">
-            <?= $row['name_role']; ?>
+       <?= $row['nama_role']; ?>
         </span>
     </td>
 
